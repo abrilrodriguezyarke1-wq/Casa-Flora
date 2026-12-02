@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Casa Flora Natural · Descubrí lo real</title>
+  <meta name="description" content="Jugos naturales de Mendoza. Se separan, cambian de color y duran lo justo: porque son fruta.">
+  <meta name="theme-color" content="#f3e3cf">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..800&family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="desk-note" aria-hidden="true">
+  <span class="logo logo--horiz"></span>
+  <p>Prototipo mobile · abrilo en el teléfono o achicá la ventana.</p>
+</div>
+
+<div class="app" id="app">
+
+  <!-- ============ HEADER ============ -->
+  <header class="topbar" id="topbar">
+    <a href="#inicio" class="topbar__brand" aria-label="Casa Flora Natural, inicio">
+      <span class="logo logo--horiz"></span>
+    </a>
+    <a href="#donde" class="btn btn--pill btn--small topbar__cta" data-goto-buy>¿Dónde lo encuentro?</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ MENU ============ -->
+  <nav class="menu grain" id="menu" aria-label="Menú principal" hidden>
+    <ul class="menu__list">
+      <li class="menu__item">
+        <button class="menu__toggle" aria-expanded="false">Jugos <i class="chev"></i></button>
+        <ul class="menu__sub">
+          <li><a href="#jugos" data-filter="puro">Línea Puro <small>4 sabores</small></a></li>
+          <li><a href="#jugos" data-filter="blend">Línea Blend <small>5 mezclas</small></a></li>
+          <li><a href="#jugos" data-filter="todos">Ver los 9 <small>con su tabla</small></a></li>
+        </ul>
+      </li>
+      <li class="menu__item">
+        <button class="menu__toggle" aria-expanded="false">Descubrí <i class="chev"></i></button>
+        <ul class="menu__sub">
+          <li><a href="#agita">Por qué se separa</a></li>
+          <li><a href="#verdades" data-card="1">Por qué cambia de color</a></li>
+          <li><a href="#verdades" data-card="2">Por qué dura lo justo</a></li>
+        </ul>
+      </li>
+      <li class="menu__item">
+        <button class="menu__toggle" aria-expanded="false">Origen <i class="chev"></i></button>
+        <ul class="menu__sub">
+          <li><a href="#origen" data-map="origen">De dónde viene la fruta</a></li>
+          <li><a href="#origen" data-map="comprar">Dónde encontrarnos</a></li>
+        </ul>
+      </li>
+      <li class="menu__item"><a class="menu__link" href="#preguntas">Preguntas</a></li>
+    </ul>
+    <p class="menu__foot">Fruta de verdad. <em>Sin maquillaje.</em></p>
+  </nav>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <p class="eyebrow reveal">Jugos naturales · Mendoza</p>
+      <h1 class="hero__title reveal">
+        <span>Descubrí</span>
+        <span>lo <em>real.</em></span>
+      </h1>
+      <div class="hero__stage">
+        <div class="hero__blob" aria-hidden="true"></div>
+        <img class="hero__bottle hero__bottle--l" src="assets/img/botella-3.webp" alt="" data-parallax="-0.06">
+        <img class="hero__bottle hero__bottle--r" src="assets/img/botella-9.webp" alt="" data-parallax="-0.1">
+        <img class="hero__bottle hero__bottle--c" src="assets/img/botella-5.webp" alt="Botella N.º 5 de Casa Flora, línea Blend" data-parallax="-0.03">
+        <span class="sticker sticker--a">sin azúcar agregada</span>
+        <span class="sticker sticker--b">se separa <b>(y está bien)</b></span>
+        <span class="sticker sticker--c">dura lo justo</span>
+      </div>
+      <p class="hero__lead reveal">Nueve jugos de fruta y verdura que se comportan como fruta: se asientan, cambian de color con cada cosecha y no duran para siempre. Te contamos por qué.</p>
+      <div class="hero__ctas reveal">
+        <a href="#agita" class="btn btn--solid">Agitá uno</a>
+        <a href="#jugos" class="btn btn--ghost">Ver los 9</a>
+      </div>
+      <svg class="curve curve--down" viewBox="0 0 400 48" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400V18C340 4 268 46 200 46S60 4 0 18Z"/></svg>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>El jugo se separa</span><i>✺</i><span>Somos naturales</span><i>✺</i><span>Duramos lo justo</span><i>✺</i><span>Agitá y seguí</span><i>✺</i>
+        <span>El jugo se separa</span><i>✺</i><span>Somos naturales</span><i>✺</i><span>Duramos lo justo</span><i>✺</i><span>Agitá y seguí</span><i>✺</i>
+      </div>
+    </div>
+
+    <!-- ============ AGITÁ (sedimento) ============ -->
+    <section class="shake grain" id="agita">
+      <p class="eyebrow eyebrow--light reveal">Experimento N.º 5</p>
+      <h2 class="title title--light reveal">¿Tu jugo <em>se separó?</em></h2>
+      <p class="shake__lead reveal">En un jugo natural, la pulpa y las fibras se asientan cuando lo dejás quieto. No es un defecto: es lo que pasa cuando no hay estabilizantes.</p>
+
+      <div class="shake__stage">
+        <button class="live-bottle" id="liveBottle" data-state="settled" aria-label="Agitar la botella" style="--juice:#687137;--clear:#a9b35c;--sed:#3c4716">
+          <span class="live-bottle__liquid" style="--mask:url(assets/img/botella-5-mascara.png)">
+            <span class="liq liq--clear"></span>
+            <span class="liq liq--sed"></span>
+            <span class="liq liq--mix"></span>
+            <span class="liq__bits" id="bits"></span>
+          </span>
+          <img class="live-bottle__glass" src="assets/img/botella-5-vidrio.webp" alt="Botella N.º 5 con el jugo asentado en el fondo">
+          <span class="tap-hint" aria-hidden="true">tocá</span>
+        </button>
+
+        <div class="shake__notes">
+          <div class="note note--settled is-on">
+            <b>Así llega a la heladera.</b>
+            <span>Abajo, la pulpa. Arriba, el jugo más claro. Todo es fruta.</span>
+          </div>
+          <div class="note note--mixed">
+            <b>Listo: mezclado.</b>
+            <span>Mismo jugo, otra vez parejo. Si lo dejás quieto, vuelve a separarse.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="shake__ctas">
+        <button class="btn btn--light" id="shakeBtn">Agitá la botella</button>
+        <button class="btn btn--line-light" id="motionBtn" hidden>Usar el sensor del teléfono</button>
+      </div>
+      <p class="shake__foot">Abajo de cada etiqueta hay una ventana: ahí ves el jugo real y te lo explicamos.</p>
+      <svg class="curve curve--down" viewBox="0 0 400 48" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400V18C340 4 268 46 200 46S60 4 0 18Z"/></svg>
+    </section>
+
+    <!-- ============ TRES VERDADES ============ -->
+    <section class="truths" id="verdades">
+      <p class="eyebrow reveal">Comprender</p>
+      <h2 class="title reveal">Tres cosas que <em>vas a notar</em></h2>
+
+      <div class="cards" id="cards">
+        <article class="card card--photo">
+          <img src="assets/img/afiche-se-separo.webp" alt="Afiche de la campaña ¿Tu jugo se separó? en un mercado natural" loading="lazy">
+          <div class="card__body">
+            <span class="card__num">01</span>
+            <h3>Se separa</h3>
+            <p>Algunos componentes se asientan con el reposo. Agitá y seguí.</p>
+          </div>
+        </article>
+
+        <article class="card card--color">
+          <span class="card__num">02</span>
+          <h3>Cambia de color</h3>
+          <p>La fruta no siempre es igual, aunque la receta sea la misma.</p>
+          <div class="lotes">
+            <div class="mini-bottle" id="colorBottle" style="--juice:#b2475a">
+              <span class="mini-bottle__liquid" style="--mask:url(assets/img/botella-3-mascara.png)"></span>
+              <img src="assets/img/botella-3-vidrio.webp" alt="Botella N.º 3 de frutilla" loading="lazy">
+            </div>
+            <div class="lotes__ctrl">
+              <label for="lote" class="lotes__label">Mové el lote</label>
+              <input type="range" id="lote" min="0" max="100" value="35" aria-describedby="loteName">
+              <div class="lotes__scale"><span>diciembre</span><span>marzo</span></div>
+              <p class="lotes__name" id="loteName">N.º 3 · Frutilla · <b>lote de enero</b></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--time">
+          <span class="card__num">03</span>
+          <h3>Dura lo justo</h3>
+          <p>Sin conservantes artificiales que la estiren, la fruta tiene sus tiempos.</p>
+          <div class="timeline" id="timeline">
+            <div class="timeline__bar"><span></span></div>
+            <div class="timeline__marks"><span>Día 1</span><span>Día 20</span></div>
+          </div>
+          <ul class="facts">
+            <li><i class="ico ico--cold"></i><b>4 °C</b><span>siempre en heladera</span></li>
+            <li><i class="ico ico--clock"></i><b>24 h</b><span>una vez abierto</span></li>
+            <li><i class="ico ico--cal"></i><b>20 días</b><span>desde que se elabora</span></li>
+          </ul>
+          <div class="stamp">Duramos<br>lo justo.</div>
+        </article>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></div>
+    </section>
+
+    <!-- ============ JUGOS ============ -->
+    <section class="shelf grain" id="jugos">
+      <p class="eyebrow eyebrow--terra reveal">Los nueve</p>
+      <h2 class="title reveal">Elegí por lo que <em>tiene adentro</em></h2>
+      <div class="tabs" role="tablist" aria-label="Filtrar por línea">
+        <button role="tab" class="tab is-on" data-line="todos" aria-selected="true">Todos</button>
+        <button role="tab" class="tab" data-line="puro" aria-selected="false">Puro <small>tapa blanca</small></button>
+        <button role="tab" class="tab" data-line="blend" aria-selected="false">Blend <small>tapa negra</small></button>
+      </div>
+      <div class="shelf__grid" id="shelf"></div>
+      <p class="shelf__hint">Tocá una botella para ver su tabla nutricional.</p>
+      <svg class="curve curve--down" viewBox="0 0 400 48" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400V18C340 4 268 46 200 46S60 4 0 18Z"/></svg>
+    </section>
+
+    <!-- ============ ESPERAS VS REAL ============ -->
+    <section class="versus" id="versus">
+      <h2 class="title reveal">Lo que la góndola <em>nos enseñó</em></h2>
+      <div class="versus__head">
+        <span>Lo que esperamos</span>
+        <span class="versus__vs">vs</span>
+        <span>Lo que pasa con fruta</span>
+      </div>
+      <ul class="versus__rows">
+        <li class="reveal"><span class="v-old">Color siempre igual</span><i class="v-ico"></i><span class="v-new">Cambia con cada cosecha</span></li>
+        <li class="reveal"><span class="v-old">Nunca se separa</span><i class="v-ico"></i><span class="v-new">Se asienta: agitás y listo</span></li>
+        <li class="reveal"><span class="v-old">Dura meses</span><i class="v-ico"></i><span class="v-new">Dura 20 días, en frío</span></li>
+        <li class="reveal"><span class="v-old">Sabor siempre idéntico</span><i class="v-ico"></i><span class="v-new">Sin azúcar agregada para emparejarlo</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ VIDA ============ -->
+    <section class="life" id="vida">
+      <p class="eyebrow eyebrow--terra reveal">Identificarse</p>
+      <h2 class="title reveal">En tu día, <em>sin exigencias</em></h2>
+      <div class="polaroids">
+        <figure class="polaroid reveal" style="--r:-4deg">
+          <img src="assets/img/vida-ritmo.webp" alt="Una corredora toma un jugo Casa Flora bajo el sol" loading="lazy">
+          <figcaption>A tu ritmo.</figcaption>
+        </figure>
+        <figure class="polaroid reveal" style="--r:3deg">
+          <img src="assets/img/vida-compartir.webp" alt="Dos amigos se ríen al sol con un jugo" loading="lazy">
+          <figcaption>Lo bueno se comparte.</figcaption>
+        </figure>
+        <figure class="polaroid polaroid--color reveal" style="--r:-2deg">
+          <div class="polaroid__block">
+            <img src="assets/img/botella-9.webp" alt="Botella N.º 9" loading="lazy">
+          </div>
+          <figcaption>Un ratito para vos.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ORIGEN / MAPA ============ -->
+    <section class="origin grain" id="origen">
+      <p class="eyebrow eyebrow--light reveal">Confiar</p>
+      <h2 class="title title--light reveal">Somos parte <em>del origen</em></h2>
+      <div class="switch" role="tablist" aria-label="Modo del mapa">
+        <button role="tab" class="switch__opt is-on" data-mode="origen" aria-selected="true">De dónde viene</button>
+        <button role="tab" class="switch__opt" data-mode="comprar" aria-selected="false" id="donde">Dónde encontrarnos</button>
+        <span class="switch__knob" aria-hidden="true"></span>
+      </div>
+
+      <div class="map" id="map">
+        <svg id="mapProv" class="map__svg is-on" viewBox="0 0 300 430" role="img" aria-label="Mapa esquemático de Mendoza con las zonas de origen"></svg>
+        <svg id="mapCity" class="map__svg" viewBox="20 -52 280 400" role="img" aria-label="Mapa esquemático del Gran Mendoza con puntos de venta"></svg>
+        <span class="map__tag">Mapa esquemático · prototipo</span>
+      </div>
+
+      <div class="map-card" id="mapCard" aria-live="polite"></div>
+      <div class="chips" id="mapChips"></div>
+
+      <div class="strip">
+        <figure><img src="assets/img/origen-cosecha.webp" alt="Cosechero con remera Somos parte del origen" loading="lazy"><figcaption>Cosecha</figcaption></figure>
+        <figure><img src="assets/img/origen-cajon.webp" alt="Cajón de cosecha Casa Flora con verduras" loading="lazy"><figcaption>Selección</figcaption></figure>
+        <figure><img src="assets/img/origen-acelga.webp" alt="Productor con delantal Casa Flora sostiene una acelga" loading="lazy"><figcaption>Producción</figcaption></figure>
+      </div>
+      <svg class="curve curve--down" viewBox="0 0 400 48" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400V18C340 4 268 46 200 46S60 4 0 18Z"/></svg>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="faq" id="preguntas">
+      <p class="eyebrow reveal">Preguntas</p>
+      <h2 class="title reveal">Lo que <em>nos preguntan</em></h2>
+      <div class="faq__list">
+        <details class="qa"><summary>¿Por qué se separa el jugo?<i></i></summary><p>Porque tiene pulpa y fibra de verdad. Con el reposo, las partes más pesadas bajan. Agitá la botella y queda pareja otra vez.</p></details>
+        <details class="qa"><summary>¿Por qué no siempre tiene el mismo color?<i></i></summary><p>La fruta cambia con la temporada y con cada cosecha. La receta es la misma; el color puede variar de un lote a otro.</p></details>
+        <details class="qa"><summary>¿Cuánto dura?<i></i></summary><p>Vence a los 20 días de elaborado. Una vez abierto, tomalo dentro de las 24 horas.</p></details>
+        <details class="qa"><summary>¿Cómo lo conservo?<i></i></summary><p>Siempre refrigerado, a 4 °C. Y antes de servir: agitá y disfrutá.</p></details>
+        <details class="qa"><summary>¿Tiene azúcar o conservantes?<i></i></summary><p>No tiene azúcar agregada ni conservantes artificiales. Es libre de gluten (sin T.A.C.C.).</p></details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer grain">
+    <span class="logo logo--stack footer__logo" role="img" aria-label="Casa Flora Natural"></span>
+    <p class="footer__claim">Fruta de verdad.<br><em>Sin maquillaje.</em></p>
+    <div class="footer__cols">
+      <ul>
+        <li><a href="#jugos">Jugos</a></li>
+        <li><a href="#agita">Por qué se separa</a></li>
+        <li><a href="#origen">Origen</a></li>
+      </ul>
+      <ul>
+        <li><a href="#origen" data-map="comprar">Dónde comprar</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+        <li><a href="#" aria-label="Instagram (próximamente)">Instagram</a></li>
+      </ul>
+    </div>
+    <p class="footer__legal">Mendoza, Argentina · ESTD 2022<br>Prototipo académico · Diseño Gráfico Final 2026 · FAD UNCuyo. Puntos de venta y zonas de origen de ejemplo.</p>
+  </footer>
+</div>
+
+<!-- ============ SHEET (tabla nutricional) ============ -->
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet__backdrop" data-close></div>
+  <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <button class="sheet__close" data-close aria-label="Cerrar">×</button>
+    <div class="sheet__grab" aria-hidden="true"></div>
+    <div class="sheet__content" id="sheetContent"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
